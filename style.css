@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "ABC Diatype-Bold";
+  src:
+    local("ABC Diatype"),
+    url("ABCDiatype-Bold-Trial.woff") format("woff"),
+}
+
+@font-face {
+  font-family: "ABC Diatype-Regular";
+  src:
+    local("ABC Diatype"),
+    url("ABCDiatype-Regular-Trial.woff") format("woff"),
+}
+body {
+    background-color: #6b8e1c;
+    margin-left: 2em;
+    margin-right: 0.2em;
+    text-align: left;
+}
+
+h1 {
+  font-family: "ABC Diatype-Bold";
+  color: #e8c877;
+  font-size: 7em;
+  margin-bottom: -0.08em;
+  margin-right: 5em;
+ line-height: -15em;
+ word-spacing: -0.1.3em;
+}
+
+h2 {
+margin-top: -0.2em;
+  font-family: "ABC Diatype-Bold";
+  font-size: 2.5em;
+  margin-bottom: -0.08em;
+  padding-top: -0.08em;
+  color: #e8c877;
+  line-height: -1em;
+}
+
+h3 {
+  font-family: "ABC Diatype-Bold";
+  color: #e8c877;
+  font-size: 2em;
+ line-height: -2em;
+ margin-bottom: -0.3em;
+}
+
+p {
+  font-family: "ABC Diatype-Regular";   
+  color: #e8c877;
+  margin-top: 1em;
+  font-size: 1.5em;
+  text-indent: 2.5em;
+ line-height: -2em;
+ margin-right: 15em;
+}
+
+li {
+font-family: "ABC Diatype-Regular";   
+  color: #e8c877;
+  font-size: 1.5em;
+ line-height: -2em;
+ margin-left: 2.5em;
+ margin-right: 15em;
+}
